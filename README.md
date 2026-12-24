@@ -17,7 +17,18 @@ Fail PHP dalam repositori ini menyediakan contoh dan latihan berkaitan:
 - gelung `for`, `while`, `do-while` dan `foreach` (`for.php`)
 - fungsi, nilai pulangan dan fungsi terbina dalam (`function.php`)
 - pengiraan pesanan jualan/POS dan koperasi (`order.php`, `koperasi.php`)
+- array numerik, array bersekutu dan array multidimensi (`array.php`)
+- pengekstrakan maklumat daripada nombor Kad Pengenalan Malaysia,
+  termasuk tarikh lahir, jantina, umur dan tempat lahir (`checkic.php`)
 
+### Aktiviti 24 Disember 2026
+
+- Menambah contoh penggunaan array numerik, array bersekutu dan array
+  multidimensi.
+- Menambah latihan mengekstrak tahun lahir, bulan, hari, jantina, umur dan
+  tempat lahir daripada nombor Kad Pengenalan.
+- Memperkemas logik pemilihan warna menggunakan `switch` dan menambah kes
+  lalai untuk warna yang tidak terdapat dalam senarai.
 
 Aktiviti ini menyokong pembelajaran asas sintaks dan logik PHP. Topik lain
 dalam Chapter 2, seperti modular coding, sessions/cookies dan secure coding,
